@@ -1,0 +1,21 @@
+==========================================
+          ATM SIMULATOR TESTBENCH
+==========================================
+TEST 1: Card insertion
+TEST 2: Incorrect PIN
+TEST 3: Insert card again
+TEST 4: Correct PIN
+TEST 5: Balance inquiry
+Current Balance = 1000
+TEST 6: Withdraw 200
+Balance after withdrawal = 800
+TEST 7: Insufficient funds
+Insufficient funds detected
+TEST 8: Deposit 500
+Balance after deposit = 1300
+------------------------------------------
+Final Account Balance = 1300
+------------------------------------------
+==========================================
+          SIMULATION COMPLETED
+==========================================
